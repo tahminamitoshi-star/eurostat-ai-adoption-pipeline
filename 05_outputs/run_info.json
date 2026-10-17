@@ -1,0 +1,38 @@
+{
+  "run_utc": "2026-10-17T14:30:35+00:00",
+  "pandas": "2.3.3",
+  "inputs": {
+    "ai": {
+      "file": "isoc_eb_ai_TANY-TPVSG_2021-2025_20261010.csv",
+      "sha256": "0dad47a1ea5960409897408914955b843abc50e41d754d71207ed71540692b2c"
+    },
+    "sbs": {
+      "file": "sbs_sc_ovw_ENT-EMP_2021-2024_20261010.csv",
+      "sha256": "0c607ba3b313e8422052535425132424c36c69456f71224049f4654107901e00"
+    },
+    "sbs_tot": {
+      "file": "sbs_sc_ovw_ENT-EMP_TOTAL-0-9_2021-2024_20261010.csv",
+      "sha256": "c87087a1383986f27106879a6228474b90b4997ae0ceba7005ed6ebc09643173"
+    },
+    "sbs_inc": {
+      "file": "sbs_sc_ovw_ENT-EMP_included-sectors_2021-2024_20261010.csv",
+      "sha256": "24f9c937020a35bac5026c176fb590259ff782043216508d2f90d8b01fd7329f"
+    },
+    "ai_nace": {
+      "file": "isoc_eb_ain2_TANY_by-sector_2021-2024_20261010.csv",
+      "sha256": "4478e121b2ceab20b0e880efa2207be6cbff6ee570d29f5b7ef2bb9e0082eed1"
+    },
+    "con_ai": {
+      "file": "isoc_eb_ai_constraint_20261010.xml",
+      "sha256": "1946b811fd099f32b563604b903829c325eedfd00c8f14f191f4b899adc364c4"
+    },
+    "con_sbs": {
+      "file": "sbs_sc_ovw_constraint_20261010.xml",
+      "sha256": "f9093261c3bf8016638d839651977cab655968c9bae480833aa14db4bf9de0b2"
+    },
+    "refpop": {
+      "file": "ict_reference_population_2009-2025_20261010.xlsx",
+      "sha256": "0ae8b4a471ef573a625ae0ded283dbc35e88b85b4a3d340aa39ae30a04941977"
+    }
+  }
+}

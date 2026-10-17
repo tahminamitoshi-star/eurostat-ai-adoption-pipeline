@@ -1,0 +1,6 @@
+02_data/processed/*
+!02_data/processed/.gitkeep
+__pycache__/
+*.pyc
+.vscode/
+~$*

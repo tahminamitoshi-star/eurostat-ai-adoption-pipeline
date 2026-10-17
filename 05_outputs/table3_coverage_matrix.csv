@@ -1,0 +1,5 @@
+Source,Classification,Activity codes,Size classes (persons employed),Population and unit,Years used
+"ICT usage survey, AI by size (isoc_eb_ai)",NACE Rev. 2,"C10-S951_X_K (one aggregate: sections C to N except K, plus 95.1)","10-49, GE10, 50-249, GE250","Enterprises, 10+ employees and self-employed; survey estimates (% of enterprises)","2021, 2023, 2024"
+"ICT usage survey, AI by sector (isoc_eb_ain2)",NACE Rev. 2,"C, D, E, F, G, H, I, J, L, M, N, S951 (and the aggregate)",GE10 only,As above,"2021, 2023, 2024"
+Structural business statistics (sbs_sc_ovw),NACE Rev. 2,"343 codes: sections B to N, P to R, divisions S95 and S96, their subdivisions and the aggregate B-S_X_O_S94; no C10-S951_X_K aggregate","TOTAL, 0-9, 10-19, 20-49, 50-249, GE250","All active enterprises; register-based counts (enterprises, persons employed)","2021, 2023, 2024 (2022 also published)"
+"ICT survey reference population (CircaBC, 2009-2025)",NACE Rev. 2,C10TS951XK (survey coverage),"E10T49, E50T249, EGE250, EGE10",Survey frame population from national business registers (thousand enterprises),"2021, 2023, 2024"

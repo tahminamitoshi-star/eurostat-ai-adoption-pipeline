@@ -1,0 +1,50 @@
+NTTS 2027 analysis summary
+Run: 2026-10-17 14:30 UTC
+
+SDMX constraint comparison
+  size_emp     shared    5  ICT only    3  SBS only    3
+  nace_r2      shared    0  ICT only    1  SBS only  343
+  geo          shared   34  ICT only    2  SBS only    3
+  TIME_PERIOD  shared    3  ICT only    1  SBS only    1
+  checks: {'excluded_sectors_in_sbs': True, 'included_sectors_in_sbs': True, 'sbs_has_10_49': False, 'sbs_has_10_19_and_20_49': True}
+
+RQ1 Coverage loss (27 countries x 3 years x 4 sizes)
+  EMP_NR: lost subtractive 58.0%, additive 52.2%, combined 50.9%; methods identical in 107/132, max diff 2.0
+  ENT_NR: lost subtractive 26.2%, additive 25.0%, combined 24.1%; methods identical in 225/236, max diff 1.0
+
+RQ2 Test A by size
+  complete only    54/81 country-years; mean |gap| 0.10 pp; max 0.46; within 0.5 pp: 54
+  lenient          80/81 country-years; mean |gap| 0.10 pp; max 0.64; within 0.5 pp: 79
+  by sector (lenient): 81/81; median |gap| 0.09; mean 0.22; within 0.5: 70; strict-complete 35
+
+RQ2 Test B, EU27, 10+
+  2021 lenient            enterprises       published   7.65 rebuilt    7.84 gap  +0.19 pp (26/27)
+  2021 complete only      enterprises       published   7.65 rebuilt    8.51 gap  +0.86 pp (17/27)
+  2021 bounds: smallest counts enterprises       published   7.65 rebuilt    7.84 gap  +0.19 pp (26/27)
+  2021 bounds: largest counts enterprises       published   7.65 rebuilt    7.84 gap  +0.19 pp (26/27)
+  2021 lenient            persons employed  published   7.65 rebuilt    8.02 gap  +0.37 pp (25/27)
+  2023 lenient            enterprises       published   8.06 rebuilt    8.18 gap  +0.12 pp (27/27)
+  2023 complete only      enterprises       published   8.06 rebuilt    8.77 gap  +0.71 pp (19/27)
+  2023 bounds: smallest counts enterprises       published   8.06 rebuilt    8.19 gap  +0.13 pp (27/27)
+  2023 bounds: largest counts enterprises       published   8.06 rebuilt    8.18 gap  +0.12 pp (27/27)
+  2023 lenient            persons employed  published   8.06 rebuilt    8.33 gap  +0.27 pp (27/27)
+  2024 lenient            enterprises       published  13.48 rebuilt   13.63 gap  +0.15 pp (27/27)
+  2024 complete only      enterprises       published  13.48 rebuilt   14.86 gap  +1.38 pp (18/27)
+  2024 bounds: smallest counts enterprises       published  13.48 rebuilt   13.63 gap  +0.15 pp (27/27)
+  2024 bounds: largest counts enterprises       published  13.48 rebuilt   13.63 gap  +0.15 pp (27/27)
+  2024 lenient            persons employed  published  13.48 rebuilt   14.14 gap  +0.66 pp (26/27)
+
+RQ2 Test C, survey population vs aligned SBS, 10+
+  EU27 2021: survey 1,531,642  SBS 1,580,949 (26/27 countries)  diff +3.2%
+  EU27 2023: survey 1,502,083  SBS 1,642,792 (27/27 countries)  diff +9.4%
+  EU27 2024: survey 1,546,873  SBS 1,650,708 (27/27 countries)  diff +6.7%
+  Same countries 2021: survey 1,497,169  SBS 1,551,414 (25 countries)  diff +3.6%
+  Same countries 2023: survey 1,473,694  SBS 1,612,163 (26 countries)  diff +9.4%
+  Same countries 2024: survey 1,518,970  SBS 1,620,243 (26 countries)  diff +6.7%
+  countries: median +4.1%, within 5%: 40/77
+  largest: DK 2021 +55%, DK 2023 +50%, DK 2024 +49%, ES 2023 +31%, PT 2021 +25%, ES 2024 +25%
+
+RQ3 Derived indicators
+  2021: estimated AI-using enterprises (10+, 26/27 countries): 123,882; employment-weighted minus headline (median): +9.66 pp
+  2023: estimated AI-using enterprises (10+, 27/27 countries): 134,456; employment-weighted minus headline (median): +11.00 pp
+  2024: estimated AI-using enterprises (10+, 27/27 countries): 224,923; employment-weighted minus headline (median): +13.16 pp

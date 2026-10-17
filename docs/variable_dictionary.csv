@@ -1,0 +1,21 @@
+Variable name,Definition,Dataset,Code,Unit,Type (source or constructed),Formula (constructed only)
+AI_pub,Enterprises using at least one AI technology,isoc_eb_ai,"E_AI_TANY, NACE C10-S951_X_K",% of enterprises,Source,
+ENT_tot,"Number of enterprises, business economy aggregate",sbs_sc_ovw,"ENT_NR, B-S_X_O_S94",Number,Source,
+ENT_k,Number of enterprises in each sector to remove,sbs_sc_ovw,"ENT_NR, B / K / P / Q / R / S952 / S96",Number,Source,
+EMP_tot,"Persons employed, business economy aggregate",sbs_sc_ovw,"EMP_NR, B-S_X_O_S94",Number,Source,
+EMP_k,Persons employed in each sector to remove,sbs_sc_ovw,"EMP_NR, B / K / P / Q / R / S952 / S96",Number,Source,
+N_aligned,"Number of enterprises in the ICT survey's sector coverage, per size class",sbs_sc_ovw,ENT_NR,Number,Constructed,"ENT_tot minus sum of ENT_k (B, K, P, Q, R, S952, S96); hidden ENT_k set to 0 (lenient)"
+N_aligned_strict,"Same as N_aligned, but missing if any component is hidden",sbs_sc_ovw,ENT_NR,Number,Constructed,ENT_tot minus sum of ENT_k; missing if any ENT_k or ENT_tot is hidden
+N_10_49,Aligned enterprises with 10 to 49 persons employed,sbs_sc_ovw,"ENT_NR, 10-19 + 20-49",Number,Constructed,N_aligned(10-19) + N_aligned(20-49)
+N_GE10,Aligned enterprises with 10 or more persons employed,sbs_sc_ovw,ENT_NR,Number,Constructed,N_10_49 + N_aligned(50-249) + N_aligned(GE250)
+E_aligned,"Persons employed in the ICT survey's coverage, per size class",sbs_sc_ovw,EMP_NR,Number,Constructed,EMP_tot minus sum of EMP_k (lenient); secondary check only
+Hidden_flag,1 if any SBS component for the cell is confidential or missing,sbs_sc_ovw,"CONF_STATUS, OBS_VALUE",0 / 1,Constructed,1 if any of the 8 NACE values is empty
+AI_rebuilt_A,Country 10+ AI share rebuilt from its three size-class shares,both,E_AI_TANY + N_aligned,%,Constructed,"sum over s of AI_pub(s) x N(s) / sum of N(s), s = 10-49, 50-249, GE250"
+Gap_A,Test A: rebuilt minus published country 10+ share,both,,percentage points,Constructed,AI_rebuilt_A minus AI_pub(GE10)
+AI_rebuilt_B,EU27 10+ AI share rebuilt from 27 country shares,both,E_AI_TANY + N_GE10,%,Constructed,"sum over countries of AI_pub(c, GE10) x N_GE10(c) / sum of N_GE10(c)"
+Gap_B,Test B: rebuilt minus published EU27 share,both,,percentage points,Constructed,"AI_rebuilt_B minus AI_pub(EU27, GE10)"
+N_GE10_EU,Test C: aligned 10+ enterprise count summed over 27 countries,sbs_sc_ovw,ENT_NR,Number,Constructed,"sum of N_GE10 over countries; compare with ICT survey population (about 1.53 million, survey 2025)"
+AI_users,Estimated number of enterprises using AI,both,E_AI_TANY + N_aligned,Number,Constructed,AI_pub / 100 x N_aligned
+AI_emp_weighted,Employment-weighted adoption rate: size-class AI shares weighted by persons employed. Equals the share of employment in AI-using enterprises only if AI users and non-users have the same average size within each size class,both,E_AI_TANY + E_aligned,%,Constructed,sum over s of AI_pub(s) x E(s) / sum of E(s)
+Coverage_loss,Share of cells that cannot be rebuilt under the strict method,sbs_sc_ovw,,%,Constructed,cells with Hidden_flag = 1 / all cells
+AI_users_survey,Estimated number of AI-using enterprises using the survey reference population as denominator,both,E_AI_TANY + reference population,Number,Constructed,AI_pub(GE10) / 100 x survey reference population (GE10)

@@ -1,0 +1,51 @@
+KEY NUMBERS FOR THE ABSTRACT (all from 05_outputs/ntts_results.xlsx)
+
+RQ1 coverage loss
+  EMP_NR: 58.0% subtractive, 52.2% additive, 50.9% either; methods identical in 107/132 cells, largest difference 2
+  ENT_NR: 26.2% subtractive, 25.0% additive, 24.1% either; methods identical in 225/236 cells, largest difference 1
+  Hidden enterprise cells in removed sectors: 148; bounded by sector total 132 (of which determined exactly, value 0: 3); median upper bound 18 enterprises
+  Not bounded by sector total: 16 (BE S952 2021, CY B 2021/2023/2024, CY S952 2021/2023/2024, IE S952 2021/2023); lower bound for these from the included sectors instead
+
+RQ2 Test A
+  size-based, complete only: 54/81; mean |gap| 0.10 pp; max 0.46; within 0.5 pp 54
+  size-based, lenient: 80/81; mean |gap| 0.10 pp; max 0.64; within 0.5 pp 79
+  sector-based, lenient: 81/81; median |gap| 0.09; mean 0.22; within 0.5 pp 70
+  Denmark sector-based gaps: 2021 -1.02, 2023 -0.74, 2024 -1.24
+
+RQ2 Test B (Table 1)
+  Year: 2021; Published EU27 share (%): 7.65; Rebuilt, lenient (%): 7.84; Gap, lenient (pp): 0.19; Countries, lenient: 26; Range under bounds (%): 7.836 to 7.841; Rebuilt, complete countries only (%): 8.51; Gap, complete only (pp): 0.86; Countries, complete only: 17; Rebuilt, employment weights (%): 8.02
+  Year: 2023; Published EU27 share (%): 8.06; Rebuilt, lenient (%): 8.18; Gap, lenient (pp): 0.12; Countries, lenient: 27; Range under bounds (%): 8.184 to 8.188; Rebuilt, complete countries only (%): 8.77; Gap, complete only (pp): 0.71; Countries, complete only: 19; Rebuilt, employment weights (%): 8.33
+  Year: 2024; Published EU27 share (%): 13.48; Rebuilt, lenient (%): 13.63; Gap, lenient (pp): 0.15; Countries, lenient: 27; Range under bounds (%): 13.626 to 13.631; Rebuilt, complete countries only (%): 14.86; Gap, complete only (pp): 1.38; Countries, complete only: 18; Rebuilt, employment weights (%): 14.14
+
+RQ2 Test C
+  EU27 2021: survey 1,531,642; SBS 1,580,949 (26/27); +3.2%
+  EU27 2023: survey 1,502,083; SBS 1,642,792 (27/27); +9.4%
+  EU27 2024: survey 1,546,873; SBS 1,650,708 (27/27); +6.7%
+  Same countries 2021: survey 1,497,169; SBS 1,551,414 (25 countries); +3.6%
+  Same countries 2023: survey 1,473,694; SBS 1,612,163 (26 countries); +9.4%
+  Same countries 2024: survey 1,518,970; SBS 1,620,243 (26 countries); +6.7%
+  countries: median +4.1%; within 5%: 40/77
+  size 10-49: median +4.7%
+  size 50-249: median +0.3%
+  size GE250: median +2.4%
+  per country (2021, 2023, 2024): DK +55/+50/+49; ES +10/+31/+25; EL +19/+10/+17; HR +15/+17/+14; CY /+19/+12; MT -3/+4/+11; DE +12/+13/+11; PT +25/+12/+10
+
+  missing from Test C: BE (survey reference population withheld, flag u)
+
+RQ3 derived indicators
+  2021: AI-using enterprises (10+) 123,882 (26/27 countries); employment-weighted minus headline: median +9.66 pp, range +2.8 to +20.9 (25 countries)
+  2023: AI-using enterprises (10+) 134,456 (27/27 countries); employment-weighted minus headline: median +11.00 pp, range +3.2 to +19.5 (27 countries)
+  2024: AI-using enterprises (10+) 224,923 (27/27 countries); employment-weighted minus headline: median +13.16 pp, range +4.0 to +23.5 (26 countries)
+
+RQ3 AI-using enterprises under two denominators (same countries)
+  2021: SBS denominator 120,833; survey denominator 113,922 (25 countries); EU level: 7.65% x 1,531,642 = 117,171
+  2023: SBS denominator 130,228; survey denominator 117,104 (26 countries); EU level: 8.06% x 1,502,083 = 121,068
+  2024: SBS denominator 217,396; survey denominator 201,553 (26 countries); EU level: 13.48% x 1,546,873 = 208,518
+
+RQ1 denominators: 324 cells per indicator = 27 countries x 3 years x 4 SBS size classes.
+  Raw SBS file: 566 of 5,376 values empty; 560 flagged confidential (C), 6 empty without flag.
+  Bounds are conservative: each hidden cell may take the whole sector remainder.
+  EU27 bounds (Table 1) let every country's count vary between its lower and upper bound at once:
+  2021: EU share 7.836 to 7.841% (26 countries); EU count 1,579,065 to 1,580,952
+  2023: EU share 8.184 to 8.188% (27 countries); EU count 1,640,082 to 1,642,794
+  2024: EU share 13.626 to 13.631% (27 countries); EU count 1,648,471 to 1,650,710
