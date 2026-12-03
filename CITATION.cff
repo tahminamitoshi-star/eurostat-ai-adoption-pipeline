@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Reproducible Integration of Eurostat ICT Usage and Structural Business Statistics: Coverage Alignment and the Measurement of Enterprise AI Adoption"
+authors:
+  - family-names: "Mitoshi"
+    given-names: "Tahmina Zaman"
+    affiliation: "University of Warsaw"
+    orcid: "https://orcid.org/0009-0000-9928-7774"
+date-released: "2026-12-04"
+repository-code: "https://github.com/tahminamitoshi-star/ntts-2027-eurostat-ai-adoption"
+license: MIT
+keywords: ["Eurostat", "SDMX", "artificial intelligence", "enterprise statistics", "official statistics", "reproducibility"]

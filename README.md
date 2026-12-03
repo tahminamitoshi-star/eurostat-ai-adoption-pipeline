@@ -5,7 +5,7 @@ Reproducible integration of two Eurostat business statistics sources, the **ICT 
 Eurostat publishes the *share* of enterprises that use AI, but not the *number*. To get the number, you need a matching count of enterprises from SBS. The two sources differ in sector coverage (NACE Rev. 2), size classes and confidential cells. This pipeline aligns them for 27 EU countries in 2021, 2023 and 2024, tests whether the alignment holds, and estimates how many enterprises use AI.
 
 **Author:** Tahmina Zaman Mitoshi, University of Warsaw ([ORCID](https://orcid.org/0009-0000-9928-7774))
-**Paper:** Extended abstract for NTTS 2027 (Eurostat New Techniques and Technologies for Statistics, Brussels, 16–18 March 2027).
+**Paper:** Extended abstract accepted at NTTS 2027 (Eurostat New Techniques and Technologies for Statistics, Brussels, 16–18 March 2027).
 
 ## Main results
 
