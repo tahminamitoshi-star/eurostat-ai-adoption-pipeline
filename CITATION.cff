@@ -8,5 +8,6 @@ authors:
     orcid: "https://orcid.org/0009-0000-9928-7774"
 date-released: "2026-12-04"
 repository-code: "https://github.com/tahminamitoshi-star/ntts-2027-eurostat-ai-adoption"
+doi: "10.5281/zenodo.24804598"
 license: MIT
 keywords: ["Eurostat", "SDMX", "artificial intelligence", "enterprise statistics", "official statistics", "reproducibility"]
